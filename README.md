@@ -1,6 +1,6 @@
 # Hi, I'm Kelvin Nogueira 👋
 
-![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=kelvinNogueira&theme=darker-than-black)
+![](https://github.com/kelvinNogueira/kelvinNogueira/blob/main/images/tux-linux-tux.gif)
 
 ## 🧑‍💻 About Me
 
@@ -16,4 +16,5 @@ Learning<p>
 Tools<p>
 [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,idea)](https://skillicons.dev)
 
-![](https://github.com/kelvinNogueira/kelvinNogueira/blob/main/images/tux-linux-tux.gif)
+## GitHub Stats
+![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=kelvinNogueira&theme=darker-than-black)
