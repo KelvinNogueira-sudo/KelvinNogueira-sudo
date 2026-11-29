@@ -1,4 +1,6 @@
-# Hello people, I'm Kelvin Nogueira 👋
+# Hi, I'm Kelvin Nogueira 👋
+
+![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=KelvinNogueira-sudo&theme=darker-than-black)
 
 ## 🧑‍💻 About Me
 
