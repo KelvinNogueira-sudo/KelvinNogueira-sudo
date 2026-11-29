@@ -5,8 +5,8 @@
 ## 🧑‍💻 About Me
 
 🧑‍🎓 I'm a Systems Analysis and Development student from UFRN-EAJ<p>
-🌱 I like to learn new tecnologys<p>
-✍️ On my free time I listen music, play games and customize my Linux laptop (I use Arch btw).<p>
+🌱 I like to learn new technologies<p>
+✍️ On my free time, I listen music, play videogames and customize my Linux laptop (I use Arch btw).<p>
 
 ## Tech Stack 
 
